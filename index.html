@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PixelForge Studio — Desarrollo & Analítica Digital</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">PF</span>
+        <span class="logo-text">PixelForge<em>Studio</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#equipo">Equipo</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#portafolio">Portafolio</a></li>
+      <li><a href="#contacto">Contáctanos</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> Disponibles para nuevos proyectos
+      </div>
+      <h1 class="hero-title reveal">
+        Construimos el<br/>
+        <span class="title-gradient">futuro digital</span><br/>
+        de tu empresa
+      </h1>
+      <p class="hero-sub reveal">
+        Diseño web de alto impacto y analítica empresarial que convierte datos en decisiones.
+        Basados en Bogotá, trabajamos para todo el mundo.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#portafolio" class="btn-primary">Ver nuestro trabajo</a>
+        <a href="#equipo" class="btn-ghost">Conocer el equipo</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-target="30">0</span><span>+</span>
+          <span class="stat-label">Proyectos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="100">0</span><span>%</span>
+          <span class="stat-label">Compromiso</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="2">0</span><span></span>
+          <span class="stat-label">Especialistas</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="code-window">
+        <div class="window-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="window-title">pixelforge_project.py</span>
+        </div>
+        <div class="code-body" id="typewriter"></div>
+      </div>
+    </div>
+    <a href="#servicios" class="scroll-down">
+      <span>Explorar</span>
+      <svg width="16" height="24" viewBox="0 0 16 24"><path d="M8 0v20M1 13l7 7 7-7" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+    </a>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Lo que hacemos</span>
+        <h2>Servicios diseñados<br/>para resultados reales</h2>
+        <p>Cada solución es construida a medida, sin plantillas, sin atajos.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="8" width="40" height="28" rx="4" stroke="currentColor" stroke-width="2"/><path d="M16 36l-4 8M32 36l4 8M12 44h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 20h8M12 26h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="28" y="16" width="10" height="14" rx="2" fill="currentColor" opacity=".2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Desarrollo Web</h3>
+          <p>Landing pages, sistemas de información y aplicaciones web construidas con HTML, CSS, JS, Python, Django y Flask.</p>
+          <ul class="service-tags">
+            <li>Landing Pages</li><li>Django / Flask</li><li>HTML · CSS · JS</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M24 6v4M24 38v4M6 24h4M38 24h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 24a8 8 0 1116 0 8 8 0 01-16 0z" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3>UI/UX & Dashboards</h3>
+          <p>Interfaces de usuario modernas y dashboards empresariales con foco en experiencia y claridad visual.</p>
+          <ul class="service-tags">
+            <li>UI/UX Design</li><li>Dashboards</li><li>MUI · Xterm</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 36V20l16-12 16 12v16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="26" width="12" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M16 20h4M28 20h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Bases de Datos</h3>
+          <p>Diseño y administración de bases de datos relacionales y no relacionales para sistemas robustos y escalables.</p>
+          <ul class="service-tags">
+            <li>PostgreSQL</li><li>MongoDB</li><li>MySQL · MariaDB</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="300">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2"/><path d="M14 24l6 6 14-14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Análisis de Datos</h3>
+          <p>Transformamos datos crudos en insights accionables. Reportes, modelos y visualizaciones que guían decisiones.</p>
+          <ul class="service-tags">
+            <li>Excel Avanzado</li><li>Power BI</li><li>ETL · Reporting</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="400">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 38V26l8-8 8 8V38" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 38V18l8-8 8 8V38" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 38h36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Procesos Empresariales</h3>
+          <p>Modelado, análisis y optimización de procesos con documentación clara y metodología estructurada.</p>
+          <ul class="service-tags">
+            <li>BPM</li><li>Flujos de Trabajo</li><li>Documentación</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal card-cta" data-delay="500">
+          <h3>¿Tienes un proyecto<br/>en mente?</h3>
+          <p>Hablemos. Sin compromisos, sin rodearse. Solo ideas claras y soluciones directas.</p>
+          <a href="#contacto" class="btn-primary">Iniciar conversación →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="proceso">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Cómo trabajamos</span>
+        <h2>Un proceso pensado<br/>para cada detalle</h2>
+      </div>
+
+      <div class="process-timeline">
+
+        <div class="process-step reveal" data-delay="0">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Descubrimiento</h3>
+            <p>Entendemos tu negocio, objetivos y usuarios. Una conversación honesta antes de escribir una sola línea de código.</p>
+          </div>
+          <div class="step-visual">
+            <div class="step-anim anim-discovery">
+              <div class="bubble b1"></div>
+              <div class="bubble b2"></div>
+              <div class="bubble b3"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step reveal" data-delay="150">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Diseño & Arquitectura</h3>
+            <p>Wireframes, flujos de datos y estructura técnica definidos antes de tocar código. Lo que se planea bien, funciona bien.</p>
+          </div>
+          <div class="step-visual">
+            <div class="step-anim anim-design">
+              <div class="wire w1"></div>
+              <div class="wire w2"></div>
+              <div class="wire w3"></div>
+              <div class="wire w4"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step reveal" data-delay="300">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Desarrollo & Datos</h3>
+            <p>Construcción iterativa con revisiones constantes. Código limpio, bases de datos optimizadas, dashboards funcionales.</p>
+          </div>
+          <div class="step-visual">
+            <div class="step-anim anim-code">
+              <div class="code-line cl1"></div>
+              <div class="code-line cl2"></div>
+              <div class="code-line cl3"></div>
+              <div class="code-line cl4"></div>
+              <div class="code-line cl5"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step reveal" data-delay="450">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Entrega & Soporte</h3>
+            <p>Deployment, documentación y acompañamiento post-lanzamiento. Tu proyecto no termina en la entrega, comienza ahí.</p>
+          </div>
+          <div class="step-visual">
+            <div class="step-anim anim-launch">
+              <div class="rocket">🚀</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALÍTICA DEMO -->
+  <section id="demo-analytics">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Demo interactivo</span>
+        <h2>Así transformamos<br/>tus datos</h2>
+        <p>Una muestra en tiempo real de lo que construimos para ti.</p>
+      </div>
+      <div class="analytics-dashboard reveal">
+        <div class="dash-sidebar">
+          <div class="dash-logo">PF Analytics</div>
+          <ul class="dash-menu">
+            <li class="active"><svg viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="7" height="7" rx="1" fill="currentColor"/><rect x="11" y="2" width="7" height="7" rx="1" fill="currentColor" opacity=".5"/><rect x="2" y="11" width="7" height="7" rx="1" fill="currentColor" opacity=".5"/><rect x="11" y="11" width="7" height="7" rx="1" fill="currentColor"/></svg>Dashboard</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="M3 14l4-5 4 3 4-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Reportes</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M10 7v3l2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Histórico</li>
+          </ul>
+        </div>
+        <div class="dash-main">
+          <div class="dash-kpis">
+            <div class="kpi">
+              <span class="kpi-label">Ingresos</span>
+              <span class="kpi-value" id="kpi1">$0</span>
+              <span class="kpi-change positive">↑ 18.4%</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Usuarios activos</span>
+              <span class="kpi-value" id="kpi2">0</span>
+              <span class="kpi-change positive">↑ 7.2%</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Conversión</span>
+              <span class="kpi-value" id="kpi3">0%</span>
+              <span class="kpi-change negative">↓ 1.1%</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Retención</span>
+              <span class="kpi-value" id="kpi4">0%</span>
+              <span class="kpi-change positive">↑ 4.3%</span>
+            </div>
+          </div>
+          <div class="dash-charts">
+            <div class="chart-area">
+              <div class="chart-title">Ventas mensuales</div>
+              <div class="bar-chart" id="barChart"></div>
+            </div>
+            <div class="chart-area">
+              <div class="chart-title">Distribución por canal</div>
+              <div class="donut-container">
+                <svg class="donut" viewBox="0 0 120 120" id="donutChart"></svg>
+                <div class="donut-legend" id="donutLegend"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section id="equipo">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">El equipo</span>
+        <h2>Las personas detrás<br/>del trabajo</h2>
+      </div>
+      <div class="team-grid">
+
+        <div class="team-card reveal" data-delay="0">
+          <div class="team-avatar">
+            <div class="avatar-placeholder">SPG</div>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="team-info">
+            <h3>Sergio E. Pinzón Garzón</h3>
+            <span class="team-role">Desarrollador Web Full Stack</span>
+            <p>Especialista en construir sistemas web completos desde la interfaz hasta la base de datos. Domina el stack Python/Django, diseño UI/UX y dashboards empresariales.</p>
+            <div class="team-skills">
+              <span>Python</span><span>Django</span><span>Flask</span>
+              <span>HTML/CSS/JS</span><span>SQL/NoSQL</span><span>UI/UX</span>
+            </div>
+            <a href="sergio.html" class="team-cv-btn">Ver hoja de vida →</a>
+          </div>
+        </div>
+
+        <div class="team-card reveal" data-delay="150">
+          <div class="team-avatar">
+            <div class="avatar-placeholder">CPG</div>
+            <div class="avatar-ring ring-alt"></div>
+          </div>
+          <div class="team-info">
+            <h3>Cristian D. Pinzón Garzón</h3>
+            <span class="team-role">Analista de Datos & Procesos</span>
+            <p>Experto en transformar datos complejos en reportes claros y accionables. Domina herramientas de BI, Excel avanzado y modelado de procesos empresariales.</p>
+            <div class="team-skills">
+              <span>Power BI</span><span>Excel Avanzado</span>
+              <span>BPM</span><span>ETL</span><span>Reporting</span><span>Analítica</span>
+            </div>
+            <a href="cristian.html" class="team-cv-btn">Ver hoja de vida →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTAFOLIO -->
+  <section id="portafolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portafolio</span>
+        <h2>Proyectos que hablan<br/>por sí solos</h2>
+      </div>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item reveal pi-large" data-delay="0">
+          <div class="pi-image">
+            <div class="pi-mockup mockup-crm">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mock-sidebar"><div class="ms" v="40"></div><div class="ms" v="60"></div><div class="ms" v="50"></div></div>
+                <div class="mock-body"><div class="mb-row"><div class="mb-card c1"></div><div class="mb-card c2"></div></div><div class="mb-table"><div class="mbt-row h"></div><div class="mbt-row"></div><div class="mbt-row"></div><div class="mbt-row"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pi-info">
+            <span class="pi-tag">Sistema de Información</span>
+            <h3>MiniCRM Empresarial</h3>
+            <p>Sistema de gestión de clientes construido con Django, autenticación personalizada, gestión de roles y dashboards de seguimiento.</p>
+            <div class="pi-techs"><span>Django</span><span>Python</span><span>PostgreSQL</span><span>JS</span></div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal" data-delay="100">
+          <div class="pi-image">
+            <div class="pi-mockup mockup-bi">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content bi-content">
+                <div class="bi-bar b1"></div><div class="bi-bar b2"></div>
+                <div class="bi-bar b3"></div><div class="bi-bar b4"></div>
+                <div class="bi-bar b5"></div>
+              </div>
+            </div>
+          </div>
+          <div class="pi-info">
+            <span class="pi-tag">Analítica</span>
+            <h3>Dashboard de Ventas</h3>
+            <p>Reporte interactivo en Power BI con KPIs en tiempo real, tendencias y segmentación por canal.</p>
+            <div class="pi-techs"><span>Power BI</span><span>Excel</span><span>SQL</span></div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal" data-delay="200">
+          <div class="pi-image">
+            <div class="pi-mockup mockup-landing">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content lp-content">
+                <div class="lp-hero"></div>
+                <div class="lp-cards"><div class="lp-c"></div><div class="lp-c"></div><div class="lp-c"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pi-info">
+            <span class="pi-tag">Diseño Web</span>
+            <h3>Landing Page Corporativa</h3>
+            <p>Diseño responsive de alto impacto con animaciones y optimización SEO para empresa de servicios.</p>
+            <div class="pi-techs"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="container">
+      <div class="contact-wrapper reveal">
+        <div class="contact-left">
+          <span class="section-tag">Contacto</span>
+          <h2>Hablemos de<br/>tu proyecto</h2>
+          <p>Sin presupuesto mínimo, sin procesos complicados. Solo cuéntanos qué necesitas.</p>
+          <div class="contact-info">
+            <div class="ci-item">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Bogotá, Colombia</span>
+            </div>
+            <div class="ci-item" id="whatsapp-item">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>WhatsApp: <strong id="wa-num">Escríbenos</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required/>
+              </div>
+              <div class="form-group">
+                <label for="empresa">Empresa (opcional)</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Tu empresa"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required/>
+            </div>
+            <div class="form-group">
+              <label for="servicio">¿Qué necesitas?</label>
+              <select id="servicio" name="servicio">
+                <option value="">Selecciona un servicio</option>
+                <option>Desarrollo Web</option>
+                <option>Dashboard / Power BI</option>
+                <option>Base de Datos</option>
+                <option>Análisis de Datos</option>
+                <option>Modelado de Procesos</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Cuéntanos más</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Describe tu proyecto, idea o necesidad..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">Enviar mensaje →</button>
+            <div id="form-success" class="form-success" style="display:none">
+              ✓ Mensaje enviado. Te respondemos pronto.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">PF</span>
+          <span class="logo-text">PixelForge<em>Studio</em></span>
+        </a>
+        <p>Desarrollando el presente digital<br/>desde Bogotá para el mundo.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <a href="#servicios">Desarrollo Web</a>
+          <a href="#servicios">UI/UX & Dashboards</a>
+          <a href="#servicios">Análisis de Datos</a>
+          <a href="#servicios">Bases de Datos</a>
+        </div>
+        <div class="footer-col">
+          <h4>Equipo</h4>
+          <a href="sergio.html">Sergio Pinzón</a>
+          <a href="cristian.html">Cristian Pinzón</a>
+          <a href="#portafolio">Portafolio</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 PixelForge Studio · Bogotá, Colombia</span>
+      <span>Hecho con ☕ y mucho código</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
